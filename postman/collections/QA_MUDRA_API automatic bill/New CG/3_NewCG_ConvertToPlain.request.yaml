@@ -1,0 +1,37 @@
+$kind: http-request
+url: "{{Domain}}/api/ConvertToPlain"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "reqContent": "{{EncryptMessage}}",
+      "checksum": "{{ALLChecksum}}",
+      "resContent": "string",
+      "forEncReq": "string",
+      "newCgParam": {
+        "additionalProp1": { "options": { "propertyNameCaseInsensitive": true }, "parent": "string", "root": "string" },
+        "additionalProp2": { "options": { "propertyNameCaseInsensitive": true }, "parent": "string", "root": "string" },
+        "additionalProp3": { "options": { "propertyNameCaseInsensitive": true }, "parent": "string", "root": "string" }
+      },
+      "newCgParamResponse": "string"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{Token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+      // Extract FileRefId
+      const fileRefMatch = response.Response.match(/FileRefId\s*:\s*(\d+)/);
+      // Save FileRefId
+      if (fileRefMatch) {
+          pm.collectionVariables.set("FileRefId", fileRefMatch[1]);
+          console.log("FileRefId:", fileRefMatch[1]);
+      } else {
+          console.log("FileRefId not found");
+      }
+    language: text/javascript
+order: 3000

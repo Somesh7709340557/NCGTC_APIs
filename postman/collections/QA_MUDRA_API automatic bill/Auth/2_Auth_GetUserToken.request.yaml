@@ -1,0 +1,28 @@
+$kind: http-request
+url: "{{Domain}}/api/GetUserToken"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \   \"reqData\":\"{{EncString}}\",\r
+
+    \   \"checksum\":\"{{EncryptChecksum}}\"\r
+
+    \   }"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+      // Save respData
+      pm.collectionVariables.set("AuthToken", response.respData);
+      // Save checksum
+      pm.collectionVariables.set("TokenChecksum", response.checksum);
+      // Display values in console
+      console.log("Response Data:", response.respData);
+      console.log("Checksum:", response.checksum);
+    language: text/javascript
+settings: {}
+order: 2000

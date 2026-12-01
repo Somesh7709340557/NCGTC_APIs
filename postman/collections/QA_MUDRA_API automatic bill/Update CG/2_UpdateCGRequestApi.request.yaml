@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{Domain}}/api/UpdateCGRequestApi"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"NewCGApiPayload\":\"\",\r
+
+    \    \"UpdateCGPayload\":\"{{UpdateCGEncString}}\",\r
+
+    \    \"checksum\": \"{{UpdateCGEncryptChecksum}}\" \r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{Token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+      // Save respData
+      pm.collectionVariables.set("UpdateCGEncryptMessage", response.EncryptMessage);
+      // Display values in console
+      console.log("UpdateCGEncryptMessage:", response.EncryptMessage);
+    language: text/javascript
+settings: {}
+order: 2000

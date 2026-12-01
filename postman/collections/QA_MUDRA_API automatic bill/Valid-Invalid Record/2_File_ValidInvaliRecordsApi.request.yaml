@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{Domain}}/API/NewCGValidInvalidRecordDetails"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"NewCGApiPayload\": \"{{File_EncString}}\",\r
+
+    \   \"UpdateCGPayload\": \"\",\r
+
+    \    \"checksum\": \"{{File_ncryptChecksum}}\"    \r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{Token}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+      // Save respData
+      pm.collectionVariables.set("File_EncryptMessage", response.EncryptMessage);
+      // Display values in console
+      console.log("File_EncryptMessage:", response.EncryptMessage);
+    language: text/javascript
+settings: {}
+order: 2000

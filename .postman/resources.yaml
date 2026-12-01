@@ -1,0 +1,14 @@
+# Use this workspace to collaborate
+workspace:
+  id: fd8d6e95-1aaa-405f-b82e-11b3c3b27a0b
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/QA_MUDRA_API automatic bill: 24691768-84887bcf-65ab-4a9b-ae1c-3dd922bc78bb
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/

@@ -1,0 +1,66 @@
+$kind: http-request
+url: "{{Domain}}/api/ConvertToPlain"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"reqContent\": \"{{File_EncryptMessage}}\",\r
+
+    \    \"checksum\":\"{{ALLChecksum}}\",\r
+
+    \    \"resContent\": \"string\",\r
+
+    \    \"forEncReq\": \"string\",\r
+
+    \    \"newCgParam\": {\r
+
+    \        \"additionalProp1\": {\r
+
+    \            \"options\": {\r
+
+    \                \"propertyNameCaseInsensitive\": true\r
+
+    \            },\r
+
+    \            \"parent\": \"string\",\r
+
+    \            \"root\": \"string\"\r
+
+    \        },\r
+
+    \        \"additionalProp2\": {\r
+
+    \            \"options\": {\r
+
+    \                \"propertyNameCaseInsensitive\": true\r
+
+    \            },\r
+
+    \            \"parent\": \"string\",\r
+
+    \            \"root\": \"string\"\r
+
+    \        },\r
+
+    \        \"additionalProp3\": {\r
+
+    \            \"options\": {\r
+
+    \                \"propertyNameCaseInsensitive\": true\r
+
+    \            },\r
+
+    \            \"parent\": \"string\",\r
+
+    \            \"root\": \"string\"\r
+
+    \        }\r
+
+    \    },\r
+
+    \    \"newCgParamResponse\": \"string\"\r
+
+    }"
+settings: {}
+order: 3000

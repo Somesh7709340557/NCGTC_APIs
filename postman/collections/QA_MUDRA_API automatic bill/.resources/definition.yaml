@@ -1,0 +1,86 @@
+$kind: collection
+variables:
+  - key: Domain2
+    value: ""
+    disabled: false
+    secret: false
+  - key: Domain
+    value: ""
+    disabled: false
+    secret: false
+  - key: Token
+    value: ""
+    disabled: false
+    secret: false
+  - key: bearer_token_03hw
+    value: ""
+    disabled: false
+    secret: false
+  - key: EncString
+    value: ""
+    disabled: false
+    secret: false
+  - key: EncryptChecksum
+    value: ""
+    disabled: false
+    secret: false
+  - key: RespData
+    value: ""
+    disabled: false
+    secret: false
+  - key: TokenChecksum
+    value: ""
+    disabled: false
+    secret: false
+  - key: NewCGEncString
+    value: ""
+    disabled: false
+    secret: false
+  - key: NewCGEncryptChecksum
+    value: ""
+    disabled: true
+    secret: false
+  - key: EncryptMessage
+    value: ""
+    disabled: false
+    secret: false
+  - key: ALLChecksum
+    value: ""
+    disabled: false
+    secret: false
+  - key: FileRefId
+    value: ""
+    disabled: false
+    secret: false
+  - key: File_EncString
+    value: ""
+    disabled: false
+    secret: false
+  - key: File_ncryptChecksum
+    value: ""
+    disabled: false
+    secret: false
+  - key: File_EncryptMessage
+    value: ""
+    disabled: false
+    secret: false
+  - key: UpdateCGEncString
+    value: ""
+    disabled: false
+    secret: false
+  - key: UpdateCGEncryptChecksum
+    value: ""
+    disabled: false
+    secret: false
+  - key: UpdateCGEncryptMessage
+    value: ""
+    disabled: false
+    secret: false
+  - key: NewCGEncryptChecksum
+    value: ""
+    disabled: false
+    secret: false
+  - key: AuthToken
+    value: ""
+    disabled: false
+    secret: false

@@ -1,0 +1,44 @@
+$kind: http-request
+url: "{{Domain}}/api/ConvertToPlain"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"reqContent\": \"{{UpdateCGEncryptMessage}}\",\r
+
+    \  \"checksum\": \"{{ALLChecksum}}\",\r
+
+    \  \"resContent\": \"string\",\r
+
+    \  \"forEncReq\": \"string\",\r
+
+    \  \"newCgParam\": {\r
+
+    \    \"additionalProp1\": { \"options\": { \"propertyNameCaseInsensitive\": true }, \"parent\": \"string\", \"root\": \"string\" },\r
+
+    \    \"additionalProp2\": { \"options\": { \"propertyNameCaseInsensitive\": true }, \"parent\": \"string\", \"root\": \"string\" },\r
+
+    \    \"additionalProp3\": { \"options\": { \"propertyNameCaseInsensitive\": true }, \"parent\": \"string\", \"root\": \"string\" }\r
+
+    \  },\r
+
+    \  \"newCgParamResponse\": \"string\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.json();
+      // Extract FileRefId
+      const fileRefMatch = response.Response.match(/FileRefId\s*:\s*(\d+)/);
+      // Save FileRefId
+      if (fileRefMatch) {
+          pm.collectionVariables.set("FileRefId", fileRefMatch[1]);
+          console.log("FileRefId:", fileRefMatch[1]);
+      } else {
+          console.log("FileRefId not found");
+      }
+    language: text/javascript
+settings: {}
+order: 3000

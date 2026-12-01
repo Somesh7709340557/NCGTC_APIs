@@ -1,0 +1,31 @@
+$kind: http-request
+url: "{{Domain}}/api/ConvertToEncryp"
+method: POST
+body:
+  type: json
+  content: '"{\"userName\":\"mudramaker\", \"password\":\"Apple123!\"}"'
+scripts:
+  - type: afterResponse
+    code: |-
+      const response = pm.response.text();
+      // Extract EncString
+      const encMatch = response.match(/EncString\s*:\s*([^,}]+)/);
+      // Extract checksum
+      const checksumMatch = response.match(/checksum\s*:\s*([^,}]+)/);
+      // Save values
+      if (encMatch && checksumMatch) {
+          pm.collectionVariables.set(
+              "EncString",
+              encMatch[1].trim().replace(/^["']|["']$/g, "")
+          );
+          pm.collectionVariables.set(
+              "EncryptChecksum",
+              checksumMatch[1].trim().replace(/^["']|["']$/g, "")
+          );
+          console.log("Both variables saved successfully");
+      } else {
+          console.log("Unable to extract response values");
+      }
+    language: text/javascript
+settings: {}
+order: 1000
