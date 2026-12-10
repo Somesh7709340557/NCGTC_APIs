@@ -6,9 +6,11 @@ workspace:
 
 cloudResources:
   collections:
-    ../postman/collections/QA_MUDRA_API automatic bill generation: 829bd8fc-8f35-4155-9b53-c8958ce052d0
-    ../postman/collections/NCGTC SEOE and CAE: 190ed554-1c61-4df5-96a3-014113823c36
-    ../postman/collections/DGQI API: 1a142929-7d96-4ef9-9762-c9c084a91c4e
+    ../postman/collections/QA_MUDRA_API automatic bill generation: 24691768-746d0c46-f35b-47d9-904f-f8bafaf11ca9
+    ../postman/collections/NCGTC SEOE and CAE: 24691768-8aea6190-0439-46cf-a6bf-f79dfb7b84c1
+    ../postman/collections/DGQI API: 24691768-b9206f1d-8938-40e6-8ae9-10052bd60811
+  globals:
+    ../postman/globals/workspace.globals.yaml: 2034a173-606e-4652-82f0-52faeeb5fc1d
 
 # All resources in the `postman/` folder are automatically registered in Local View.
 # Point to additional files outside the `postman/` folder to register them individually. Example:
