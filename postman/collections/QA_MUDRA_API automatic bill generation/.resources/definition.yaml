@@ -12,3 +12,4 @@ variables:
   NewCGEncryptChecksum: ""
   EncryptMessage: ""
   UpdateCGEncryptMessage: ""
+  https://testcoll.ncgtc.in: ""
