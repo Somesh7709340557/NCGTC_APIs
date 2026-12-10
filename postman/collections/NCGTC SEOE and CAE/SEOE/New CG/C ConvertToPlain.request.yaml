@@ -1,0 +1,51 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToPlain"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "reqContent": "hDvPhh2/c8ehx+6SayJrwYBXvbZCogdNd/wI2md7Z/ldUofoSwNmX5nngLHLpmkZfga3t6sjjKHhSgvlmsdPudy2/6LFiFe0xUoixTfW26DuDK+O4AyxOKi2UlC67VOwUYGpBHUtPzB/y456g271iHfBXLrEDWGjwYCLXU1LbAtWJwmS2PKYT7LPqBPEL96brxEUbQuQpqzruQ1Scjaye/ArpAYj4KiZmYb/YQrKPxBMPQ/iv8wxgUfn3DSsFuRtkcuHFd/nhQqzvOh8HTyaccXBY2jJyD7j1WY9xVsw7fO82EpE677ittD40PkI8uZYBRQzbDrH/LjnxHTDC9k6RJ7YgFwKeiSiUBfnDRHwGzaDBnFl49BKTv3JGNSpdsaCUr1O8XkRaZ/REyReW8bkAEyopm5axIWYh8xgBegtWH/tznAcgy1S7g4OTMOMl6BLjTheXSzYqN0hpoINiOe+HWojDOXuqeeSZHNvaNy6q5NgKb/Ic9cbFhh3cX0BNhV72Knr5uAg7AIONcv5wIfB/j8L0Xri/ng69heK/7tPYjZ3HE0XdTZXSg1b644hZmK//GWBp7Vm9uTy2kppT0Zm3SRvuJ2z96N4VaxQIechzUYn3jvTgNfAZxkAi1W9gINk557oPgC3uLjcmXvsuUvk08B+SRMiTUi9+R1/txug2P42CXKTV0O1YU4ZrFV4n7FZfshFO7mdDRDo+SyrVCFjkZKjjJyXV/MGj+S50mFHYk/V+PbXOuLEhuVCsvxXGtjaUAhbvJxqbTFr/vJPgSUc2ORtvUqqsraj2z2LKxDRnDLhzKyYTXylyThECUirR2R+61Ow5IQoSWFODpEWZJft8f6tqqQ+QSvZsu6rI1K1z9pPpp5ex68Vb0m1+8HlNhfdrSxbc+NSg4SOJi1XVo0g++aZSIkhC2wyeFZs2GsCdX6cu6BOrcA9oF5N5dRx2dIl1Nml6xWPWc6qkwnlqBzj8Dy21e60TVcVnKUo6NHumZvWP3Emk+2J5Nwb9NxlRtXOuQVpG55e+ss0u1wVtktSOveuRDE4stNXRG52SbISJXSHTuYj4YlbkzxBrWvnbqkw9GnKNMi6+rmcel9mDX4WZ/2lIIgsjKUSdFVXOp3QcCtlnQt52pJBPZhwXIJSMFxaiLsThz/j2SeF8qQmZUOlrQu6gBkQEKiEauCsBmzZN98=",
+      "resContent": "string",
+      "forEncReq": "string",
+      "newCgParam": {
+        "key_0": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_1": {
+          "options": {
+            "propertyNameCaseInsensitive": false
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_2": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        }
+      },
+      "newCgParamResponse": "string"
+    }
+examples: ./.resources/C ConvertToPlain.resources/examples
+order: 3000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\r\n  \"schemecode\": \"CAE\",\r\n  \"FromDate\": \"\",\r\n  \"ToDate\": \"26-08-2027\"\r\n}"'
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/A Post paym  To Encryp.resources/examples
+order: 2000

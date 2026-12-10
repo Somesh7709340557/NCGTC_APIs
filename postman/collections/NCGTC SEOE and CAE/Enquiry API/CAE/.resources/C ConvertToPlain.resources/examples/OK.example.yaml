@@ -1,0 +1,61 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/ConvertToPlain"
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Authorization
+      value: Bearer <token>
+      description: "Added as a part of security scheme: bearer"
+  body:
+    type: json
+    content: |-
+      {
+        "reqContent": "hDvPhh2/c8ehx+6SayJrwYBXvbZCogdNd/wI2md7Z/kZWMc4U9VD/1KDavshqriFdbwpHKUWk78OHjHC28unMz9kU4Mc6Y8DR1JYOwSi5maEFCZ4jQLonND/snGCa7KvUYVEUqDrL15V2Qg/xCj+aXCUG5SS0utBLTEiiNxyQK0F7wPE+PFjmvcOAzDjeQX4bkMD63CY6wfqjUMkEIBfGy+NiBBvZPq5t4r9APpTegviv3y/9ucADxgLb6fnb1dcU0v97YRzCSaBXkOfSPlE+FVdfeM/w5RkIXzn8wmJHxBIOe5xGZiyoy0JeOUBI/o2b4D9xSf+b5RQnndaDI+Ewmttp3fn+70GR3vkpYbeuOVPmX0kc8jcslGBr0InVjy8tcZz+fbkh8TnNlQbyBgPbAya1t/isMJ8NLYiMzdoEi9d1AgrHTfPfFQVrzdueS4VzmEyq6sqNyWw7DZdS6mUNjuNUUqp7rY74DngjnhS04DC9UnpX28fwwxPknt6hnWNdsJ1Pbmvr+fk27N3w6kjG/dmhoiORKxIKjR1cCbkkSUTWFzoRPr4AjBQSslwVZRa","checksum":"4b148ddda923dc9a28a31ecc228dfc377fafcc777413c7408321db9b707729f2",
+        "resContent": "string",
+        "forEncReq": "string",
+        "newCgParam": {
+          "key_0": {
+            "options": {
+              "propertyNameCaseInsensitive": true
+            },
+            "parent": {
+              "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+            },
+            "root": {
+              "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+            }
+          },
+          "key_1": {
+            "options": {
+              "propertyNameCaseInsensitive": false
+            },
+            "parent": {
+              "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+            },
+            "root": {
+              "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+            }
+          },
+          "key_2": {
+            "options": {
+              "propertyNameCaseInsensitive": true
+            },
+            "parent": {
+              "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+            },
+            "root": {
+              "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+            }
+          }
+        },
+        "newCgParamResponse": "string"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: ""
+order: 1000

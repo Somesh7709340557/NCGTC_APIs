@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/PostPaymentRequest"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "request": "qWcvb7NrVI2OM66AAcKW8Q20WmP9ipnueRQUbB9MmVHcdVAJ0AGYKJFBjZUVTUoK0G6MZ3Mx+r8t23lqLK7OgR59YNpOn9ZXPAdlBWiNoHw=","checksum":"6d89c5cf460a7a3436fe65ce1443d2a11a378d2c680789517d81fb58994cbc0c"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/B Post Payment Request.resources/examples
+order: 1000

@@ -1,0 +1,23 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/NewCGRequest"
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Authorization
+      value: Bearer <token>
+      description: "Added as a part of security scheme: bearer"
+  body:
+    type: json
+    content: |
+      {
+        "request": "qWcvb7NrVI2OM66AAcKW8Q20WmP9ipnueRQUbB9MmVFelptaUHruyp54Q0clTxBoWu1Wus6VWkXax9ebMMV8dcmmVT4xK0ClFgq7KAPukD7vARltQ+GaxSBH+KxiT1Iy","checksum":"4fce34ab5cb42e7e75041eb1a0c353d91b3481836cb07d69f210b9e4534817c0"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: "{EncString:Kr++JTVKu2sT6pcepCRaHC63AJts7HX/O+zJwd9u+xM6hkDdwATrPT9mBk0NQXVZS8tiy5Zh3l/iUIzjBBp3n/gIqxgcYfn6Smt5CINBj/GiPk0wOLVIQ3qotmT5fNhDFIRetYxywArLhVGi58R99HBgWUNFWymAZ2rXAOdNZflSq2qHuuFGC3CWxODpZ3317YxfLk39XldKWaLgC4C8phXjxk1ugX5jwoJwZL8KqPgh+yRXPfIxYHDPmsAugrBgeKQWlTjqtE5yXGA7hguUUyW2eb3DmznQhg2/mr0EGdfW/XFiqchjhngOJK7J9gZVPQT0EifLik3jXjr8J9nsyP6hLGSNSnHflutBH7rrWFj8FZTsegKZOPm5/xR+oBc2NZH7fUvw6nFFRWJuVfLqcibM9+18ImE4vUAzz/G6HISU2M43G68IUWTH3QVNT5NAoOxrq75xHTRj0TEzeFEoMsM2+gQWZC8lNImX6XN3XLcZBzHwB2bq0fxsRADMdY1rUa4sFk/duhRqFs3etyYoa1Fx1ER9elIjm4HrCj6oFmqQcjKjTZX0iIONJWF04YkSSq/AEFpikN183T7KYV0V7bkLaaYAKmCif/vYu3xAtFuOY2ZnXeZuKZfcL8y4QAk5hu9zUV8A2N76cX3DxjOBRVq1KFzLzJmUTXNN677de5PVDkatf8AKGEutcehPmP/jil204Tdv39U37r2oIj/DZM0nGhCPEjlMZ4PBrzzcvXiTVaEb3KOPeMRIu4Fy/wGgVYpuW4ucwdOIN6YjI0EB/Ue4I24teYYqXXri+S5siv1e4v9N+t6p7z+6qfSp+LM9pMHVbP/CmIXXc33IVvWdCjFWJF6cT6y99o4psfQePdT1mJ0UvQB/1MYiSyFwxR9QGZ4Ylv1oTfQxiXSPSWf54Tm0lvUiQuYttKwzXKKRszigMs99RwGd3w92Os/Qsxld9Ql74P/NZtsEp5QyNsAPIWQe/kXeZkhwU6Z12YaRsMLpvDmfE6zgLh4dPazjkqaV+D0YRpytisT9tTnefQqU4Wmx6+vvHI/W3Nm7BsOBBt0=,checksum:9ecaaa99d00523efc65595fa92d289899cc18b7420901b57dd0093ca058773f3}"
+order: 1000

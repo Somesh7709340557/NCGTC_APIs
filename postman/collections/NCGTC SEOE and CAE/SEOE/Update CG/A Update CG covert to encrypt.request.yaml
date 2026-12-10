@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\"schemecode\":\"EMG\",\"mliname\":\"SBIBank\",\"updates\":[{\"CGPAN\":\"CGEMGGEN2409202600357181\",\"UIN\":\"SPMIES939394933493\",\"AmendmentDate\":\"15-10-2026\",\"LimitEnhancedReduced\":\"Reduced\",\"LimitEnhancedReducedAmount\":\"4000000\",\"ExpiryDate\":\"30-11-2027\"},{\"CGPAN\":\"CGEMGGEN2309202600357179\",\"UIN\":\"SPMIES939394933493\",\"AmendmentDate\":\"15-10-2026\",\"LimitEnhancedReduced\":\"Reduced\",\"LimitEnhancedReducedAmount\":\"4000000\",\"ExpiryDate\":\"30-11-2027\"}]}"'
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/A Update CG covert to encrypt.resources/examples
+order: 2000

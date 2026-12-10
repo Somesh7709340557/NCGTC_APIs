@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\"userName\":\"SEOApi\", \"password\":\"Pass@1234\"}"'
+examples: ./.resources/A ConvertToEncryp Login.resources/examples
+order: 2000

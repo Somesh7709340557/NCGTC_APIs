@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\"schemecode\": \"CAE\",\"MLIID\":1}"'
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/A ConvertToEncryp.resources/examples
+order: 1000

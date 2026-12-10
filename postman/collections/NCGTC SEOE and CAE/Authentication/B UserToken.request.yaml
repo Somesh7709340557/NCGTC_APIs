@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/UserToken"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+       "reqData":"02svGpNsAlGDgIQvy6jFehrT8e3LhKgXG246dm8m2x2r+R/R80mcpu68m1Rw65Sn","checksum":"76bfbc9f23c6b970dae83ec885d61393d2d0baa393199c118d2b393e3c28264c"
+    }
+examples: ./.resources/B UserToken.resources/examples
+order: 1000

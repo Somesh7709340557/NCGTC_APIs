@@ -1,0 +1,51 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToPlain"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "reqContent": "hDvPhh2/c8ehx+6SayJrwYBmbHM5TwHl1wWuVJowqmw5oPUZ/Kv3AJvubBWkJk61SPTIRUL/vH5wzE6g7FqStTRDcGHqlES2Y00LdHOqWLQhaj1tdTMdC7xvou7OVsQZ",
+      "resContent": "string",
+      "forEncReq": "string",
+      "newCgParam": {
+        "key_0": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_1": {
+          "options": {
+            "propertyNameCaseInsensitive": false
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_2": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        }
+      },
+      "newCgParamResponse": "string"
+    }
+examples: ./.resources/C Convert To Plain.resources/examples
+order: 3000

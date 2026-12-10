@@ -1,0 +1,23 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/NewCGRequest"
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Authorization
+      value: Bearer <token>
+      description: "Added as a part of security scheme: bearer"
+  body:
+    type: json
+    content: |
+      {
+        "request": "qWcvb7NrVI2OM66AAcKW8W271z15DiWeUS5hNhgsXUSbQchmgqw7FhU14hPZY01qmQL9yypxXx28nAqJuH11vLy7+TuK+Il6z1wLU/duGtrbsbf22u7EbcMuUBk41rkaueeyCBq3VyBj3TRuYwEPooi6ef+dZ88SIjxqQwzXMelypPZWWbF9jhWFDMOA1E8pkdOIQLbm3W2N6CZoSJTTpy/Nj7AJV86cibrcq/oLHCLQsYSVYChUMOFlbh5jYB5Oq6Bhv4gPzaIcn/NaHosJgyEjdn7q9fkCRogxtSez+cAuScRPlFaWU7aFolEKSnvxvlS0OYSq8QYvBJFpvXWPpAFnAQKVqZtb4n2Scw+wRBkQ4fe4igtJ2G+p3GbM9WyAF/qDqT7VunlEWqdueCpUFRrYmZBVP+0bwC2ObUiGvC/PO1xUFjtRa/2BACNBVKn08zrv6/rAavvWWx6uluEe5aAXtxiGEd2woBngnnpSXVHI5kUG70vQaHkCwmiOSdvfulPivtaVIWfVgi2ugsiGxUU77KncpsSGGH28Sa9ObJcQnweXAtSKZVK8V7yCBcaf5Zimk0wyBRV4GiecoPrXnw8dg5ya7aJQa4tWk1TMjCVgpffE1v4EloKKkp7oGq7ukAlpVU+oEWf5emX+2xlFhPHuBKltx/4UjAiiKcd/Z0M9W1BARlJ89p/Pa20hx5WzF1BJA12UVsL/b2sCu2Awn5yW5BJFMR9n4N5x1r40dD3tnLLgwdi2MiVcQcZG4aUpnaMZUeZSbJAqKCx10N6ao8KSCQj5fsQ6LgD+xcJm+G/5KLPysyVHgCDaNCnRP4SXRJ6H4VSRjXCu/od9Th+9MzIYX7XkpbT+iHVDFqlshjC1XatMDE6vZp2MYKf048GUmW1fNls+xvpZJiMfOyuwNdBFRka/QxVlp1WElaSxN2GQWgQ5qVR588N+SFtBcoMYItO0a2kx9v2TTRzUakFjOrjpGXcGffcFhXuOBnCe3/Y34lzGSrzB+Q/a7vqbK47Na5FPwZFLvTt59GfIEucxPLLoMo2+QyapLJ/j3xlg7ZeziZwBMvWve5Arx11aNKH+Ee/BkPaGCCVwvizXnxGD+4h6dXOo7XUSTNbIKASpWOILDEoRVhWIOQaPsMFp9FlQywqHcSQNrZSUBmyUrkAp156UxnvqmO6FmQBV5qRV6Ec=","checksum":"e5eb992ae3be90490c707533a8e962a0847e6116d97e1fc834aa48e4dd1faf95"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: "{EncString:Kr++JTVKu2sT6pcepCRaHC63AJts7HX/O+zJwd9u+xM6hkDdwATrPT9mBk0NQXVZS8tiy5Zh3l/iUIzjBBp3n/gIqxgcYfn6Smt5CINBj/GiPk0wOLVIQ3qotmT5fNhDFIRetYxywArLhVGi58R99HBgWUNFWymAZ2rXAOdNZflSq2qHuuFGC3CWxODpZ3317YxfLk39XldKWaLgC4C8phXjxk1ugX5jwoJwZL8KqPgh+yRXPfIxYHDPmsAugrBgeKQWlTjqtE5yXGA7hguUUyW2eb3DmznQhg2/mr0EGdfW/XFiqchjhngOJK7J9gZVPQT0EifLik3jXjr8J9nsyP6hLGSNSnHflutBH7rrWFj8FZTsegKZOPm5/xR+oBc2NZH7fUvw6nFFRWJuVfLqcibM9+18ImE4vUAzz/G6HISU2M43G68IUWTH3QVNT5NAoOxrq75xHTRj0TEzeFEoMsM2+gQWZC8lNImX6XN3XLcZBzHwB2bq0fxsRADMdY1rUa4sFk/duhRqFs3etyYoa1Fx1ER9elIjm4HrCj6oFmqQcjKjTZX0iIONJWF04YkSSq/AEFpikN183T7KYV0V7bkLaaYAKmCif/vYu3xAtFuOY2ZnXeZuKZfcL8y4QAk5hu9zUV8A2N76cX3DxjOBRVq1KFzLzJmUTXNN677de5PVDkatf8AKGEutcehPmP/jil204Tdv39U37r2oIj/DZM0nGhCPEjlMZ4PBrzzcvXiTVaEb3KOPeMRIu4Fy/wGgVYpuW4ucwdOIN6YjI0EB/Ue4I24teYYqXXri+S5siv1e4v9N+t6p7z+6qfSp+LM9pMHVbP/CmIXXc33IVvWdCjFWJF6cT6y99o4psfQePdT1mJ0UvQB/1MYiSyFwxR9QGZ4Ylv1oTfQxiXSPSWf54Tm0lvUiQuYttKwzXKKRszigMs99RwGd3w92Os/Qsxld9Ql74P/NZtsEp5QyNsAPIWQe/kXeZkhwU6Z12YaRsMLpvDmfE6zgLh4dPazjkqaV+D0YRpytisT9tTnefQqU4Wmx6+vvHI/W3Nm7BsOBBt0=,checksum:9ecaaa99d00523efc65595fa92d289899cc18b7420901b57dd0093ca058773f3}"
+order: 1000

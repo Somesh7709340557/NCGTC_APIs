@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\"schemecode\":\"CAE\",\"borrowers\":[{\"MLIName\":\"Canara Bank\",\"MLIID\":\"1\",\"ExporterName\":\"Somesh01\",\"ExporterITPAN\":\"AAAAA0005A\",\"IECCode\":\"A242342343\",\"UdyamRegistrationNumber\":\"UDYAM-AA-10-0000005\",\"UIN\":\"Bank of Baroda 04\",\"Email\":\"\",\"MobileNumber\":\"912345678565\",\"Gender\":\"M\",\"Religion\":\"1\",\"CasteCategory\":\"1\",\"ConstitutionType\":\"1\",\"EntityType\":\"1\",\"AddressLine\":\"123 Industrial Area\",\"City\":\"Ghaziabad\",\"District\":\"519\",\"State\":\"27\",\"PinCode\":\"123451\",\"InterventionType\":\"DEC\",\"CustomerId\":\"CanaraDEC 05\",\"LoanAccountNumber\":\"CanaraOIE 05\",\"SanctionAmount\":\"5000000\",\"SanctionDate\":\"19-08-2026\",\"IndustryNature\":\"1\",\"IndustrySector\":\"1\",\"TenureOfLoan\":\"11\",\"IntrestRate\":\"8.5\",\"GuaranteeAmount\":\"5000000\",\"GuaranteeStartDate\":\"19-08-2026\",\"GuaranteeEndDate\":\"19-08-2027\",\"TransactionId\":\"DECC-SBININBBXXX-10028\"},{\"MLIName\":\"Canara Bank\",\"MLIID\":\"1\",\"ExporterName\":\"Somesh01\",\"ExporterITPAN\":\"AAAAA0004A\",\"IECCode\":\"A242342343\",\"UdyamRegistrationNumber\":\"UDYAM-AA-10-0000004\",\"UIN\":\"Bank of Baroda 03\",\"Email\":\"\",\"MobileNumber\":\"912345678565\",\"Gender\":\"F\",\"Religion\":\"1\",\"CasteCategory\":\"1\",\"ConstitutionType\":\"1\",\"EntityType\":\"1\",\"AddressLine\":\"123 Industrial Area\",\"City\":\"Ghaziabad\",\"District\":\"519\",\"State\":\"27\",\"PinCode\":\"123451\",\"InterventionType\":\"OIE\",\"CustomerId\":\"CanaraOIE 01\",\"LoanAccountNumber\":\"CanaraOIE 02\",\"SanctionAmount\":\"50000000\",\"SanctionDate\":\"19-08-2026\",\"IndustryNature\":\"1\",\"IndustrySector\":\"1\",\"TenureOfLoan\":\"11\",\"IntrestRate\":\"8.5\",\"GuaranteeAmount\":\"50000000\",\"GuaranteeStartDate\":\"19-08-2026\",\"GuaranteeEndDate\":\"19-08-2027\",\"TransactionId\":\"DECC-SBININBBXXX-10002\"}]}"'
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 2000

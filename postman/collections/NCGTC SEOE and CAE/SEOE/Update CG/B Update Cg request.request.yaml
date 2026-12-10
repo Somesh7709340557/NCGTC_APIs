@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/api/UpdateCGRequest"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "request": "Kr++JTVKu2sT6pcepCRaHI2SRw54fY0jgzZwPXsxuyqiNRuKHRuQ+vc9Tu86g+1hHWLG5Prru/xnSErD44R1uGvxVV4CufkXnq3tpcKv/yPCepOVBy9tHb05QnSC3P/acDoIqt9Bl2kyJwkRO6WwCmxQqnn0V0M/z0qtin0wxWClWn3cbI+IFILc4EJRuxtKkuID6CDGm2fYsNy/gulV7aopRxtlCz/Pafr0vFCG28PTJQt8QTO3XF+sJuCXtnb+iw2sMWnIPaSLc7/IHVJ/Q8mYPPBaXSu1iqpMgRHEc57pNoa5BNj7yX96qHcWtRnzcT+W6AqUR6oslSlaZHxnuWP09LSbwP7b3kdxkhpmC25mCB5buXitn8ib+/rbXiohcSvHahqSI6o0kiWHthWX2bGD9B25yO5jvhpnNn3uutHl2SHBhNz1tBwjJosgAgzGjrVpDoTe1Xd+j8vIhBtG0cHo5cFXGvHrNpERsWooGdm+PZweGLlEuWMmVpFtQPeqqiEodIIxwMLkDURc3M6vGnoAy7Z7+aYHNz4wDP9g+hyf4QZKFpfV+yiWOLVCcFRb5Ev0zGaG2KQ2LQCNRTvXnQ==","checksum":"935183b94b61a007f147a62a740a149c16514c8ecd98fef1b741fb790449ebda"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 1000

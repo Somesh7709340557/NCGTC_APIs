@@ -1,0 +1,50 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToPlain"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "reqContent": "hDvPhh2/c8ehx+6SayJrwd1cBhGy8VSgfbu6eSMBjrQEzQcldEAK1ii1WZCwepebZ4jW1Ygyw0J1LwuQpOBip9Y7mTXwwNiShtI7AqF75OEvaaVczoQbE1/DIxnK6Quus5hBTJw8qdg/8PraNnrKZUDdwwmZke0zeJgoRSIXVlE45SVi/xq1z4mPE2cEV7H9UrAni5nM84s98Yb+KkWZxmEFjG+4xCNZuxGp6FgQ5Yns7MoFDV3p+Gz2ELOhXpOWfvdq//pBG/h7wtoTIQUwCbf6Hzh7W5gmarQA8dKamYM3jvLIQtxj6tftfGVFpYQioX0K5lDLAlyfsvlKf99w5vu2+XzVB8olV0sm5LIwlOtVnxhrx0nggnTyArN5X6NXL4SYLcP3PFaJBcp/QlXR8OsYOCAfcrORmyWGMWBsTwgQJvxk372Sut+O4kVpKzTq8lNvtR3L13qx8obw4kRlckKAVjn3NB7JFKhoip43xmt3L2zHHwHOa+8+wCl6uMHOLyaTMxWrlfeFQVEQFieqaAxVJpI5YikiJad51hzEqCU+4GhcO7dXNiLrfGd2a6D01zpC5TENTRFlY40KYw0kw87IMGzTbTPLzCZOit63UzV4gjwWo/3ECk6YIAhmAkISnhfhtWpDkOhS0E4LE4OiX2fThNmNwei0Gg/DV60uAI2zbtcLtTAL+nscBCoA7huJvTITBACQZZDzm3pKNL7mYWR/fPRY6X+8zLz/lHN6QdUSlXUZiePn7dPrHHYCNVezBTGBHmC0rPCGP6GAZBZgDQ==",
+      "resContent": "string",
+      "forEncReq": "string",
+      "newCgParam": {
+        "key_0": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_1": {
+          "options": {
+            "propertyNameCaseInsensitive": false
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_2": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        }
+      },
+      "newCgParamResponse": "string"
+    }
+order: 3000

@@ -1,0 +1,18 @@
+$kind: http-request
+name: /api/NewCGRequest
+url: "{{baseUrl}}/api/GetMLIList"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "request": "qWcvb7NrVI2OM66AAcKW8W271z15DiWeUS5hNhgsXUSbQchmgqw7FhU14hPZY01qmQL9yypxXx28nAqJuH11vLy7+TuK+Il6z1wLU/duGtplxAUVYHDrTWHPz+2Sdg/4Q8mfxlUPjjiW6s0TsrlmwpNRUFARileMeqSJIeHfQ0S/OntChZ8EXcJqydRb7+yXUjiRSlyXfmTlBQyrKS+7hiHFG6dEGbXu6ARygnZcf+4LxH3LcGT/4sgb5S8DjK0teKLoahc5mMAh0WKPuPt9JjBK1SycLiLhL0HHWYxTFhPD1aZ8bormd5lPu84wW8NTmdlWbwDnCsbAEFDjCSV4KIP/Cd/9IjCChDVzf3k1eZ7hSX+zZ+w4seCFgboJgDcUwHsllFT8z40y/VHCniMCRHWtZY8aZvhXCZwrEiwfSqljwUoUvrwtnjh4yLLdpAYksSUcxxdgi4KaQXNPbiOeXMJs+aV6jrY0Y1Q8QPntAjU1tvIpBFCLwjuywV2WczA3khOdhrOfBK/scf0kimKbZ/bx+JojbYNb5ZrZjtJyqhM/SRtCxef8qQOKSkqsesIWMybTq7iqwz94cxqiHrilu1DgAb4g1/b26X20b46ws0i7LEiamreZx+fed6D8kUA5NW0TAVfwSZTJJiZ0WhnPSZddIue9SWuGNpDyHPDyITe3pv7/ZQtu4ADU9/lTOqwW6EV6U1xSXgmthp946kWckbbV1W9ef1HF3Dqeu9Me0YLJeOQe69ok21lu3hcUE1R+kCPgllRqVvIW9JHIUVTG3c9jKm4JNxwfdryCEOJZfz0Os3LqTrYvkwGxlKw/C88l6MZoMLzW3DA05eTPxzTNTJjiFi7Gbz+MMGAik0m2IpJ+znRPUBZSAZKbwmo7/ZRZ4YSIzCZVP3ztOKvatgEuREw6z1k7B7GZgAoIDfGLP2SGma8gPIHCCfp+qGaaRFa8SuNqqnC4BCoCYbTL7mdtquhgUrlnzSwATru9JwlfERgUYoj17HlUl+r//OKIQcmOkznkwcf4tXFJnnPTrTnaECzcpKizkGgSJCL8R3W2kfzQvjNl8PCKCZTiFhRPCwBi4/+W8iXih/YXZ6RWqDVUcwuv+ZyAXiDL54prJSUCr3HwfspGGvSqyqD0UVcwifI6N6Ux7pVxXtSXHKOGG+wVqXTzqPsoGy+tSO+d+N+XXw4=","checksum":"fdf3f016434fb0d9e3b657a170a3c015a649383ae4cff9172769f5955685d1b8"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/-api-NewCGRequest.resources/examples
+order: 1000

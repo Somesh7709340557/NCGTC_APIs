@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\"schemecode\":\"EMG\",\"mliusername\":\"SBIBank\",\"borrowers\":[{\"BeneficiaryName\":\"Aarav\",\"IECCode\":\"3240342343\",\"ApplicantName\":\"Roshan jahan\",\"BeneficiaryBank\":\"SBI\",\"DocumentType\":\"RP\",\"DocumentNumber\":\"RP0001\",\"UdyamRegistrationNumber\":\"UDYAM-BH-00-1100002\",\"UINNumber\":\"SPMIES939394933493\",\"TransactionID\":\"RP-UGIQW0-01\",\"TransactionDate\":\"23-09-2026\",\"TransactionAmount\":\"10000000\",\"RiskCategory\":\"80\",\"ExpiryDate\":\"29-09-2027\",\"ExporterType\":\"1\",\"Services\":\"TraditionalFoods\",\"TargetExportMarkets\":\"Gambia\",\"IssuingBank\":\"QABANK5,MH\",\"ExposureLimit\":\"Y\",\"PANNo\":\"ABXQL2243K\",\"AddressLine\":\"ShivakTower,SEEPZ,Mumbai\",\"City\":\"Mumbai\",\"District\":\"519\",\"State\":\"27\",\"country\":\"Gambia\",\"PinCode\":\"400932\",\"MobileNumber\":\"6723423423\",\"Gender\":\"M\",\"Religion\":\"3\",\"CasteCategory\":\"1\"},{\"BeneficiaryName\":\"Vivaan\",\"IECCode\":\"3240342343\",\"ApplicantName\":\"Roshan jahan\",\"BeneficiaryBank\":\"SBI\",\"DocumentType\":\"SBLC\",\"DocumentNumber\":\"SBLC0001\",\"UdyamRegistrationNumber\":\"UDYAM-BH-00-1100002\",\"UINNumber\":\"SPMIES939394933493\",\"TransactionID\":\"SBLC-GIQW0-01\",\"TransactionDate\":\"23-09-2026\",\"TransactionAmount\":\"10000000\",\"RiskCategory\":\"90\",\"ExpiryDate\":\"29-09-2027\",\"ExporterType\":\"1\",\"Services\":\"TraditionalFoods\",\"TargetExportMarkets\":\"Gambia\",\"IssuingBank\":\"QABANK5,MH\",\"ExposureLimit\":\"Y\",\"PANNo\":\"APQQX2244K\",\"AddressLine\":\"ShivakTower,SEEPZ,Mumbai\",\"City\":\"Mumbai\",\"District\":\"519\",\"State\":\"27\",\"country\":\"Gambia\",\"PinCode\":\"400932\",\"MobileNumber\":\"6723423423\",\"Gender\":\"M\",\"Religion\":\"3\",\"CasteCategory\":\"1\"}]}"'
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/A ConvertToEncryp.resources/examples
+order: 2000

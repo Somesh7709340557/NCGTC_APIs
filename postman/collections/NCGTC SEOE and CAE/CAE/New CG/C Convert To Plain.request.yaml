@@ -1,0 +1,50 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToPlain"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "reqContent": "hDvPhh2/c8ehx+6SayJrwYBXvbZCogdNd/wI2md7Z/ngaMN/FMaaFA9eFdrrglbjRfZGvGrsJCfNqBVaxAniQBWgXp1mgTRrGRizzgeBisAHRHIiYreGIEc9t5gfpDDewNwbI5MwWN7VugZ/NK2EbnH2FlE5dP6nRz7W/iumPyHd2BW/3A7/UqzKmHsWFNxX4TijfIeQRHJ0dPwi6cC0FJYDdU+JWV5X7EmgtswT45WkFbt3h5Dn+I8RgV/Kjt80YmzL1LYC/OOzgyjiXMK9Oc/fxaA+T2pkoycLmSC9ePclQgWIa5QauAmFJ8W2IJsyUsSPeQw+Oxs3f4tHyh2NVsrxHH6kuTqOsfUu5Y/OhQZuJaN2/nvaJScll50hN/EOYK/7nTj2QDdpDzOSSIVeAe0HVHFLp2YSlTfqYK5PkAcxtAEC6teujpvMEOqFnvxhQnZ5xc8zKYzS3m7GIDQLxFPfGeQmh5et9yU1Ro0A254ivWSuYA81SP5z4ArJPCnfxLPyhZxUUY9T3uwM67mxO0ezlhZhJ+7dPmWbGAFmzA7BHT37WCd0/R/WUnIJQo3M",
+      "resContent": "string",
+      "forEncReq": "string",
+      "newCgParam": {
+        "key_0": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_1": {
+          "options": {
+            "propertyNameCaseInsensitive": false
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_2": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        }
+      },
+      "newCgParamResponse": "string"
+    }
+order: 3000

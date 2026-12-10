@@ -1,0 +1,20 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/api/ConvertToEncryp"
+  method: POST
+  headers:
+    - key: Content-Type
+      value: application/json
+    - key: Authorization
+      value: Bearer <token>
+      description: "Added as a part of security scheme: bearer"
+  body:
+    type: json
+    content: '"{\"schemecode\":\"CAE\",\"borrowers\":[{\"MLIName\":\"Canara Bank\",\"MLIID\":\"1\",\"ExporterName\":\"Somesh01\",\"ExporterITPAN\":\"AAAAA0000A\",\"IECCode\":\"A242342343\",\"UdyamRegistrationNumber\":\"UDYAM-AA-10-0000000\",\"UIN\":\"Bank of Baroda 01\",\"Email\":\"\",\"MobileNumber\":\"912345678565\",\"Gender\":\"F\",\"Religion\":\"1\",\"CasteCategory\":\"1\",\"ConstitutionType\":\"1\",\"EntityType\":\"1\",\"AddressLine\":\"123 Industrial Area\",\"City\":\"Ghaziabad\",\"District\":\"519\",\"State\":\"27\",\"PinCode\":\"123451\",\"InterventionType\":\"OIE\",\"CustomerId\":\"CanaraOIE 01\",\"LoanAccountNumber\":\"CanaraOIE 01\",\"SanctionAmount\":\"180000\",\"SanctionDate\":\"19-08-2026\",\"IndustryNature\":\"1\",\"IndustrySector\":\"1\",\"TenureOfLoan\":\"11\",\"IntrestRate\":\"8.5\",\"GuaranteeAmount\":\"170000\",\"GuaranteeStartDate\":\"19-08-2026\",\"GuaranteeEndDate\":\"19-08-2027\",\"TransactionId\":\"Canara-OIE-01\"},{\"MLIName\":\"Canara Bank\",\"MLIID\":\"1\",\"ExporterName\":\"Somesh01\",\"ExporterITPAN\":\"AAAAA0001A\",\"IECCode\":\"A242342343\",\"UdyamRegistrationNumber\":\"UDYAM-AA-10-0000001\",\"UIN\":\"Bank of Baroda 02\",\"Email\":\"\",\"MobileNumber\":\"912345678565\",\"Gender\":\"M\",\"Religion\":\"1\",\"CasteCategory\":\"1\",\"ConstitutionType\":\"1\",\"EntityType\":\"1\",\"AddressLine\":\"123 Industrial Area\",\"City\":\"Ghaziabad\",\"District\":\"519\",\"State\":\"27\",\"PinCode\":\"123451\",\"InterventionType\":\"DEC\",\"CustomerId\":\"CanaraDEC 01\",\"LoanAccountNumber\":\"CanaraOIE 01\",\"SanctionAmount\":\"180000\",\"SanctionDate\":\"19-08-2026\",\"IndustryNature\":\"1\",\"IndustrySector\":\"1\",\"TenureOfLoan\":\"11\",\"IntrestRate\":\"8.5\",\"GuaranteeAmount\":\"170000\",\"GuaranteeStartDate\":\"19-08-2026\",\"GuaranteeEndDate\":\"19-08-2027\",\"TransactionId\":\"\"}]}"'
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: ""
+order: 1000
