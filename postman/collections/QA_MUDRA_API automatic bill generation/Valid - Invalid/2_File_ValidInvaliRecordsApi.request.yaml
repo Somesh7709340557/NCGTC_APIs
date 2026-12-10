@@ -18,12 +18,14 @@ auth:
     token: "{{Token}}"
 scripts:
   - type: afterResponse
-    code: |-
-      const response = pm.response.json();
-      // Save respData
-      pm.collectionVariables.set("File_EncryptMessage", response.EncryptMessage);
-      // Display values in console
-      console.log("File_EncryptMessage:", response.EncryptMessage);
+    code: "const response = pm.response.json();\r
+
+      // Save respData\r
+
+      pm.collectionVariables.set(\"File_EncryptMessage\", response.EncryptMessage);\r
+
+      // Display values in console\r
+
+      console.log(\"File_EncryptMessage:\", response.EncryptMessage);"
     language: text/javascript
-settings: {}
 order: 2000

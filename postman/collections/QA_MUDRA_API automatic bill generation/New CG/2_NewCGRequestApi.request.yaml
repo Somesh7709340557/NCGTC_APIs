@@ -1,0 +1,31 @@
+$kind: http-request
+url: "{{Domain}}/api/NewCGRequestWithSurgeAPI"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"NewCGApiPayload\": \"{{NewCGEncString}}\",\r
+
+    \  \"UpdateCGPayload\": \"\",\r
+
+    \  \"checksum\": \"{{NewCGEncryptChecksum}}\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{Token}}"
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      // Save respData\r
+
+      pm.collectionVariables.set(\"EncryptMessage\", response.EncryptMessage);\r
+
+      // Display values in console\r
+
+      console.log(\"EncryptMessage:\", response.EncryptMessage);"
+    language: text/javascript
+order: 3557

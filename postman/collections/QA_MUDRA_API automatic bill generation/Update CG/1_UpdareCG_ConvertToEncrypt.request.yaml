@@ -1,0 +1,47 @@
+$kind: http-request
+url: "{{Domain}}/api/ConvertToEncryp"
+method: POST
+body:
+  type: json
+  content: '"\"PortFolioId\":\"MUDAUSF20252026C\",\"mudra-borrowers\":{\"borrowers\":[{\"custid\":\"V18\",\"acctno\":\"AV2227\",\"outamt\":\"150\",\"loanclose\":\"Y\",\"loanclosedt\":\"28-05-2025\",\"frstdisamt\":\"2000\",\"frstdisdt\":\"29-05-2025\",\"acctnpa\":\"N\",\"npadt\":\"\",\"npacat\":\"2\",\"overdueamt\":\"1\",\"overdueamtcat\":\"1\",\"modsancamt\":\"1000003\",\"modsancdt\":\"28-05-2025\",\"pan\":\"\",\"taruncategoryearlier\":\"Y\",\"accountsrepaidsatisfactorily\":\"Y\",\"AnyLoansInNPASuitFiledSettledOTS\":\"N\"}]}"'
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.text();\r
+
+      // Extract EncString\r
+
+      const encMatch = response.match(/EncString\\s*:\\s*([^,}]+)/);\r
+
+      // Extract checksum\r
+
+      const checksumMatch = response.match(/checksum\\s*:\\s*([^,}]+)/);\r
+
+      // Save values\r
+
+      if (encMatch && checksumMatch) {\r
+
+      \    pm.collectionVariables.set(\r
+
+      \        \"UpdateCGEncString\",\r
+
+      \        encMatch[1].trim().replace(/^[\"']|[\"']$/g, \"\")\r
+
+      \    );\r
+
+      \    pm.collectionVariables.set(\r
+
+      \        \"UpdateCGEncryptChecksum\",\r
+
+      \        checksumMatch[1].trim().replace(/^[\"']|[\"']$/g, \"\")\r
+
+      \    );\r
+
+      \    console.log(\"Both variables saved successfully\");\r
+
+      } else {\r
+
+      \    console.log(\"Unable to extract response values\");\r
+
+      }"
+    language: text/javascript
+order: 1000

@@ -1,0 +1,31 @@
+$kind: http-request
+url: "{{baseUrl}}/api/UserToken"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+       "reqData":"{{EncString}}",
+       "checksum":"{{EncryptChecksum}}"
+       }
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      // Save respData\r
+
+      pm.collectionVariables.set(\"AuthToken\", response.respData);\r
+
+      // Save checksum\r
+
+      pm.collectionVariables.set(\"TokenChecksum\", response.checksum);\r
+
+      // Display values in console\r
+
+      console.log(\"Response Data:\", response.respData);\r
+
+      console.log(\"Checksum:\", response.checksum);"
+    language: text/javascript
+order: 1000

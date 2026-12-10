@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{baseUrl}}/api/GetDGQIData"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"request\": \"{{DGQIEncString}}\",\r
+
+    \  \"checksum\": \"{{DGQIEncryptChecksum}}\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{DGQIToken}}"
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      // Save respData\r
+
+      pm.collectionVariables.set(\"EncryptMessage\", response.response);\r
+
+      // Display values in console\r
+
+      console.log(\"EncryptMessage:\", response.response);"
+    language: text/javascript
+order: 2002

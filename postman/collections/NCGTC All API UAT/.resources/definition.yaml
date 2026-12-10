@@ -1,0 +1,16 @@
+$kind: collection
+description: ""
+variables:
+  baseUrl: ""
+  EncString: ""
+  EncryptChecksum: ""
+  AuthToken: ""
+  TokenChecksum: ""
+  DGQIToken: ""
+  DGQIEncString: ""
+  DGQIEncryptChecksum: ""
+  EncryptMessage: ""
+auth:
+  - id: aad6fcfd-ceae-4884-be4d-2dc5e20e1166
+    type: bearer
+    name: bearer auth

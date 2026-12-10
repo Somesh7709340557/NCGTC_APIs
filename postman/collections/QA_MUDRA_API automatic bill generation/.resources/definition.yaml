@@ -1,0 +1,14 @@
+$kind: collection
+description: ""
+variables:
+  Domain1: ""
+  Domain: ""
+  Token: ""
+  EncString: ""
+  EncryptChecksum: ""
+  AuthToken: ""
+  TokenChecksum: ""
+  NewCGEncString: ""
+  NewCGEncryptChecksum: ""
+  EncryptMessage: ""
+  UpdateCGEncryptMessage: ""

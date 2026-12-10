@@ -1,0 +1,54 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToPlain"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "reqContent": "{{EncryptMessage}}",
+      "resContent": "string",
+      "forEncReq": "string",
+      "newCgParam": {
+        "key_0": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_1": {
+          "options": {
+            "propertyNameCaseInsensitive": false
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        },
+        "key_2": {
+          "options": {
+            "propertyNameCaseInsensitive": true
+          },
+          "parent": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          },
+          "root": {
+            "value": "<Circular reference to #/components/schemas/JsonNode detected>"
+          }
+        }
+      },
+      "newCgParamResponse": "string"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 3000

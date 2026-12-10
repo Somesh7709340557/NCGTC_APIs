@@ -15,11 +15,14 @@ body:
 
     \  \"newCgParam\": {\r
 
-    \    \"additionalProp1\": { \"options\": { \"propertyNameCaseInsensitive\": true }, \"parent\": \"string\", \"root\": \"string\" },\r
+    \    \"additionalProp1\": { \"options\": { \"propertyNameCaseInsensitive\":
+    true }, \"parent\": \"string\", \"root\": \"string\" },\r
 
-    \    \"additionalProp2\": { \"options\": { \"propertyNameCaseInsensitive\": true }, \"parent\": \"string\", \"root\": \"string\" },\r
+    \    \"additionalProp2\": { \"options\": { \"propertyNameCaseInsensitive\":
+    true }, \"parent\": \"string\", \"root\": \"string\" },\r
 
-    \    \"additionalProp3\": { \"options\": { \"propertyNameCaseInsensitive\": true }, \"parent\": \"string\", \"root\": \"string\" }\r
+    \    \"additionalProp3\": { \"options\": { \"propertyNameCaseInsensitive\":
+    true }, \"parent\": \"string\", \"root\": \"string\" }\r
 
     \  },\r
 
@@ -41,4 +44,4 @@ scripts:
       }
     language: text/javascript
 settings: {}
-order: 3000
+order: 4000

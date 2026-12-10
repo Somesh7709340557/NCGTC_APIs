@@ -1,0 +1,49 @@
+$kind: http-request
+url: "{{baseUrl}}/api/ConvertToEncryp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '"{\"fromMonth\":\"2025-01\",\"toMonth\":\"2026-09\"}"'
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.text();\r
+
+      // Extract EncString\r
+
+      const encMatch = response.match(/EncString\\s*:\\s*([^,}]+)/);\r
+
+      // Extract checksum\r
+
+      const checksumMatch = response.match(/checksum\\s*:\\s*([^,}]+)/);\r
+
+      // Save values\r
+
+      if (encMatch && checksumMatch) {\r
+
+      \    pm.collectionVariables.set(\r
+
+      \        \"DGQIEncString\",\r
+
+      \        encMatch[1].trim().replace(/^[\"']|[\"']$/g, \"\")\r
+
+      \    );\r
+
+      \    pm.collectionVariables.set(\r
+
+      \        \"DGQIEncryptChecksum\",\r
+
+      \        checksumMatch[1].trim().replace(/^[\"']|[\"']$/g, \"\")\r
+
+      \    );\r
+
+      \    console.log(\"Both variables saved successfully\");\r
+
+      } else {\r
+
+      \    console.log(\"Unable to extract response values\");\r
+
+      }"
+    language: text/javascript
+order: 2000
