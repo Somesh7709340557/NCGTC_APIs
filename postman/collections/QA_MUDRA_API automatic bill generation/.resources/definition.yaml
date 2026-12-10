@@ -2,7 +2,7 @@ $kind: collection
 description: ""
 variables:
   Domain1: ""
-  Domain: ""
+  Domain: https://testcoll.ncgtc.in
   Token: ""
   EncString: ""
   EncryptChecksum: ""
